@@ -2,8 +2,8 @@
 -r compat-requirements.txt
 
 # Packaging
-pip ~= 26.2.1; python_version >= "3.10"
-setuptools == 84.0.0; python_version >= "3.10"
+pip ~= 26.3.0; python_version >= "3.10"
+setuptools == 84.2.1; python_version >= "3.10"
 build ~= 1.6.1; python_version >="3.10"
 twine == 7.0.0; python_version >= "3.10"
 
@@ -12,7 +12,7 @@ tox >= 4.42.0, <= 4.65.1; python_version >= "3.11"
 -r tests/requirements.txt
 
 # Checking
-pylint == 4.1.2; python_version >= "3.10"
+pylint == 4.1.4; python_version >= "3.10"
 astroid == 4.3.4; python_version >= "3.10"
 flake8 == 7.4.1; python_version >= "3.10"
 black[colorama] ~= 26.10.1; python_version >= "3.10"
